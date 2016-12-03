@@ -1,1 +1,0 @@
-The sidebar for the main and secondary characters.
