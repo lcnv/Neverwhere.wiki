@@ -7,10 +7,10 @@ The entries should be as factual as possible and serve as a resource for people 
 
 Hub Crossroad;
 
-[Character, monster, and NPC Hub](https://github.com/lcnv/Neverwhere/wiki/Hub:-Characters,-Monsters,-and-NPC's)
+[Characters, Monsters, and NPC's](https://github.com/lcnv/Neverwhere/wiki/Hub:-Characters,-Monsters,-and-NPC's)
 
-[Game mechanics Hub](https://github.com/lcnv/Neverwhere/wiki/Hub:-Game-Mechanics)
+[Game Mechanics](https://github.com/lcnv/Neverwhere/wiki/Hub:-Game-Mechanics)
 
-[Storyboarding Hub](https://github.com/lcnv/Neverwhere/wiki/Hub:-Storyboarding)
+[Storyboarding](https://github.com/lcnv/Neverwhere/wiki/Hub:-Storyboarding)
 
-[Worldbuilding Hub](https://github.com/lcnv/Neverwhere/wiki/Hub:-Worldbuilding)
+[Worldbuilding](https://github.com/lcnv/Neverwhere/wiki/Hub:-Worldbuilding)
