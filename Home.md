@@ -4,6 +4,7 @@ The main purpose of the wiki is to build the background of the world that we wil
 The entries should be as factual as possible and serve as a resource for people writing stories in the future.
 
 Major Game Hubs;
+
 [Character, monster, and NPC Hub](https://github.com/lcnv/Neverwhere/wiki/Hub:-Characters,-Monsters,-and-NPC's)
 
 [Game mechanics Hub](https://github.com/lcnv/Neverwhere/wiki/Hub:-Game-Mechanics)
